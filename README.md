@@ -32,51 +32,51 @@ Revenue is calculated as `UnitPrice * Quantity * (1 - Discount)` from the `Order
 ## 🖼️ Query Results Preview
 
 ### Data check: rows in every table
-![Data check: rows in every table](images/query_01_data_check.png)
+![Data check: rows in every table](image/query_01_data_check.png)
 
 ### Sales overview
-![Sales overview](images/query_02_sales_overview.png)
+![Sales overview](image/query_02_sales_overview.png)
 
 ### Top 10 products by revenue
-![Top 10 products by revenue](images/query_03_top_products.png)
+![Top 10 products by revenue](image/query_03_top_products.png)
 
 ### Revenue by category
-![Revenue by category](images/query_04_categories.png)
+![Revenue by category](image/query_04_categories.png)
 
 ### Top 10 suppliers by revenue
-![Top 10 suppliers by revenue](images/query_05_top_suppliers.png)
+![Top 10 suppliers by revenue](image/query_05_top_suppliers.png)
 
 ### Employee performance (RANK window function)
-![Employee performance](images/query_06_employees.png)
+![Employee performance](image/query_06_employees.png)
 
 ### Monthly revenue with month-over-month change (CTE and LAG window function)
-![Monthly revenue with month-over-month change](images/query_07_monthly_revenue.png)
+![Monthly revenue with month-over-month change](image/query_07_monthly_revenue.png)
 
 ### Top 10 customers by revenue
-![Top 10 customers by revenue](images/query_08_top_customers.png)
+![Top 10 customers by revenue](image/query_08_top_customers.png)
 
 ### Customer spending groups (CTE and NTILE window function)
-![Customer spending groups](images/query_09_customer_groups.png)
+![Customer spending groups](image/query_09_customer_groups.png)
 
 ### Top 10 countries by revenue
-![Top 10 countries by revenue](images/query_10_countries.png)
+![Top 10 countries by revenue](image/query_10_countries.png)
 
 ### Shipper performance and late shipments
-![Shipper performance and late shipments](images/query_11_shippers.png)
+![Shipper performance and late shipments](image/query_11_shippers.png)
 
 ### Discount impact
-![Discount impact](images/query_12_discount_impact.png)
+![Discount impact](image/query_12_discount_impact.png)
 
 ### Top 3 products in each category (RANK window function)
-![Top 3 products in each category](images/query_13_top_products_per_category.png)
+![Top 3 products in each category](image/query_13_top_products_per_category.png)
 
 ### Products to reorder
-![Products to reorder](images/query_14_products_to_reorder.png)
+![Products to reorder](image/query_14_products_to_reorder.png)
 
 ### Customers who never placed an order (LEFT JOIN)
-![Customers who never placed an order](images/query_15_customers_no_orders.png)
+![Customers who never placed an order](image/query_15_customers_no_orders.png)
 
-All 15 queries with their outputs are in [`Query_Results.pdf`](Query_Results.pdf), and the screenshots of every query are in the [`images/`](images/) folder.
+All 15 queries with their outputs are in [`Query_Results.pdf`](Query_Results.pdf), and the screenshots of every query are in the [`image/`](image/) folder.
 
 ## 💡 Key Insights
 
@@ -138,7 +138,7 @@ sql-northwind-trading-analysis/
 ├── queries.sql
 ├── northwind.db
 ├── Query_Results.pdf
-└── images/
+└── image/
     ├── query_01_data_check.png
     ├── query_02_sales_overview.png
     ├── query_03_top_products.png
@@ -161,7 +161,7 @@ sql-northwind-trading-analysis/
 | `queries.sql` | 15 commented queries: data check, sales overview, products, categories, suppliers, employees, monthly trend, customers, customer groups, countries, shippers, discounts, top products per category, reorder list, customers with no orders |
 | `northwind.db` | The database (original 830 orders) |
 | `Query_Results.pdf` | Every query with its output |
-| `images/` | Screenshots of each query run in DB Browser for SQLite |
+| `image/` | Screenshots of each query run in DB Browser for SQLite |
 
 ## 📚 Dataset
 
